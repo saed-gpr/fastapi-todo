@@ -1,0 +1,4 @@
+summary/
+venv/
+*.db
+*.db-journal
