@@ -13,5 +13,5 @@ class TodoResponse(TodoBase):
     is_completed : bool
 
     model_config = {
-        'from_attributes': True
+        "from_attributes": True
     }
