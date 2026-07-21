@@ -1,4 +1,4 @@
-from database import Base
+from app.database import Base
 from sqlalchemy import Integer, String, Boolean, Column
 
 class Todo(Base):
