@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  background-color: #111827; /* تنظیم رنگ دارک اصلی */
+  color: #F3F4F6;
+}
