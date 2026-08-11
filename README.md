@@ -2,6 +2,10 @@
 
 A full-stack Todo application built with **FastAPI** and **React + Vite**.
 
+## demo
+
+<img width="1427" height="734" alt="demo" src="https://github.com/user-attachments/assets/5fc4c89e-370f-4935-9baa-e0b987dba5a6" />
+
 ## 🚀 Installation & Setup
 
 ### 1. Clone the repository
